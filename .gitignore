@@ -1,0 +1,10 @@
+credit_card_fraud_10k*.csv
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+.env
